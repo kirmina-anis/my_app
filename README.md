@@ -1,16 +1,17 @@
-# my_app
+# Movies App
 
-A new Flutter project.
+A Flutter application that displays a list of movies with images, titles, descriptions, release dates, and ratings.  
 
-## Getting Started
+## Features
+- Scrollable list of movies using `ListView`.
+- Each movie shows:
+  - Poster image
+  - Title
+  - Short description
+  - Release date
+  - Rating
+- Custom AppBar with title and menu icon.
+- Responsive layout using `Row`, `Column`, and `Expanded`.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Assets
+Movie images are stored in the `images/` folder. Make sure paths in `pubspec.yaml` are correct.
